@@ -16,7 +16,7 @@ METRICS_PATH = ROOT / "metrics.json"
 
 PARAMS = {
     "n_estimators": 50,
-    "max_depth": 2,
+    "max_depth": 10,
     "random_state": 42
 }
 
